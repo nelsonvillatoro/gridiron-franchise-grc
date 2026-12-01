@@ -1,0 +1,13 @@
+id,risk,likelihood,impact,score,rating,nist_csf_2,pci_dss_v4,treatment,owner
+R01,Ticketing and payment systems breached through stolen staff credentials,4,5,20,High,PR.AA,8.4 / 8.3,Mitigate: enforce MFA for all staff and admins,CISO
+R02,Former employees keep access after leaving,4,4,16,High,PR.AA,8.2.5,Mitigate: same-day deprovisioning tied to HR terminations,IT Director
+R03,Ransomware halts game-day operations,3,5,15,High,RS.MA / PR.DS,12.10,Mitigate: offline backups and tested recovery plan,CISO
+R04,Card data stored or logged outside the payment environment,3,5,15,High,PR.DS,3.4 / 12.5,Mitigate: data discovery and scope reduction,Compliance Lead
+R05,Third-party vendor with weak security exposes fan data,3,4,12,Medium,GV.SC,12.8,Mitigate: vendor risk assessment before onboarding and yearly,Procurement
+R06,Users hold more access than their job needs,4,3,12,Medium,PR.AA,7.2,Mitigate: quarterly access reviews and role-based access,System Owners
+R07,Staff fall for phishing,4,3,12,Medium,PR.AT,12.6,Mitigate: training and phishing simulations,Security Team
+R08,Unpatched stadium network and POS devices,3,4,12,Medium,ID.RA / PR.PS,6.3,Mitigate: monthly patch cycle with exceptions logged,IT Operations
+R09,Security incidents not detected quickly,3,4,12,Medium,DE.CM,10.4,Mitigate: central log monitoring and alerting,Security Team
+R10,No tested incident response plan,3,4,12,Medium,RS.MA,12.10.1,Mitigate: written plan and yearly tabletop exercise,CISO
+R11,Shared admin accounts make actions untraceable,2,4,8,Medium,PR.AA / DE.CM,8.2.1,Mitigate: unique IDs and logged privileged sessions,IT Director
+R12,Fan app has no regular security testing,2,3,6,Low,ID.RA,11.4,Accept for now: schedule annual test next budget cycle,Product Owner
